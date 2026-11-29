@@ -1,0 +1,53 @@
+# 课程思政 · 思维工具微课（与网页教材中嵌入的微课一一对应）
+# 生成课件时，本章有微课的，会在对应小节末尾自动加一页“思维工具微课”，也可在底稿里写 !ideology 编号 指定位置。
+# 微课重做或换链接时只改这里：video 是网页教材里的视频路径（相对 site_url），cover 是封面截图。
+- id: V1
+  title: 分数很高的模型，到底在看哪里？
+  tool: 找反例
+  duration: '4:45'
+  summary: 把哈士奇认成狼，是因为模型看的是背景的雪，用反例看清模型在看哪里。
+  chapter: 4
+  section: '4.1'
+  section_title: 图像分类任务
+  video: assets/video/v1.mp4
+  cover: images/ideology/v1.jpg
+- id: V2
+  title: 新模型高了五个点，是真的变好了吗？
+  tool: 基线对照
+  duration: '4:36'
+  summary: 新模型高了五个点，可两次用的不是同一批测试照片：先对齐基线再比较。
+  chapter: 5
+  section: '5.4'
+  section_title: 置信度门槛与评估指标
+  video: assets/video/v2.mp4
+  cover: images/ideology/v2.jpg
+- id: V3
+  title: 同一个系统，为什么有的脸总认错？
+  tool: 三问来源
+  duration: '4:07'
+  summary: 人脸识别对深肤色女性的错误率高达三成多，追问训练数据缺了谁。
+  chapter: 1
+  section: '1.2'
+  section_title: 五类常见的视觉任务
+  video: assets/video/v3.mp4
+  cover: images/ideology/v3.jpg
+- id: V4
+  title: 用同学的脸做一段视频，先问谁？
+  tool: 授权与知情
+  duration: '4:12'
+  summary: 用同学的照片做换脸视频之前，先问一句：他知道并且同意吗？
+  chapter: 8
+  section: '8.6'
+  section_title: 生成内容的标识与版权
+  video: assets/video/v4.mp4
+  cover: images/ideology/v4.jpg
+- id: V5
+  title: 两千张图一下午做完，能直接用吗？
+  tool: AI 起草、我来验证
+  duration: '4:02'
+  summary: 分割模型一下午抠完两千张图，直接上线却缺了耳机线：AI 起草，人来验证。
+  chapter: 6
+  section: '6.4'
+  section_title: 分割一切模型 SAM
+  video: assets/video/v5.mp4
+  cover: images/ideology/v5.jpg
