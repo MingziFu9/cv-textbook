@@ -260,7 +260,7 @@ r = model("照片.jpg", conf=0.5)[0]       # 只保留置信度 ≥ 0.5 的框
 !!! tip "指标只在同一个数据集上可比"
     YOLO 官方公布的 COCO mAP 和我们在 KITTI 小样本上算出的 mAP 不能直接比较：数据集不同、类别不同、难度不同。比较模型时，要在同一个验证集上、用同样的设置测。
 
-??? microvideo "思维工具微课｜新模型高了五个点，是真的变好了吗？　4 分 36 秒"
+??? microvideo "思维工具微课｜新模型高了五个点，是真的变好了吗？　2 分 26 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/v2.jpg">
       <source src="../../assets/video/v2.mp4" type="video/mp4">

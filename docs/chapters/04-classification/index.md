@@ -94,7 +94,7 @@ description: 理解图像分类任务和 Top-1、Top-5，直观认识卷积神�
 !!! tip "预训练模型的答案都来自它学过的类别"
     分类模型不会说“我不知道”。不管你给它看什么，它都会从自己学过的类别里挑一个“最像的”。所以，**先确认你要认的东西在不在它的类别表里**。不在，就要用自己的数据重新训练，这就是 4.4 节的迁移学习。
 
-??? microvideo "思维工具微课｜分数很高的模型，到底在看哪里？　4 分 45 秒"
+??? microvideo "思维工具微课｜分数很高的模型，到底在看哪里？　2 分 13 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/v1.jpg">
       <source src="../../assets/video/v1.mp4" type="video/mp4">

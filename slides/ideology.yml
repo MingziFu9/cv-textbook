@@ -4,7 +4,7 @@
 - id: V1
   title: 分数很高的模型，到底在看哪里？
   tool: 找反例
-  duration: '4:45'
+  duration: '2:13'
   summary: 把哈士奇认成狼，是因为模型看的是背景的雪，用反例看清模型在看哪里。
   chapter: 4
   section: '4.1'
@@ -14,7 +14,7 @@
 - id: V2
   title: 新模型高了五个点，是真的变好了吗？
   tool: 基线对照
-  duration: '4:36'
+  duration: '2:26'
   summary: 新模型高了五个点，可两次用的不是同一批测试照片：先对齐基线再比较。
   chapter: 5
   section: '5.4'
@@ -24,7 +24,7 @@
 - id: V3
   title: 同一个系统，为什么有的脸总认错？
   tool: 三问来源
-  duration: '4:07'
+  duration: '2:22'
   summary: 人脸识别对深肤色女性的错误率高达三成多，追问训练数据缺了谁。
   chapter: 1
   section: '1.2'
@@ -34,7 +34,7 @@
 - id: V4
   title: 用同学的脸做一段视频，先问谁？
   tool: 授权与知情
-  duration: '4:12'
+  duration: '2:23'
   summary: 用同学的照片做换脸视频之前，先问一句：他知道并且同意吗？
   chapter: 8
   section: '8.6'
@@ -44,7 +44,7 @@
 - id: V5
   title: 两千张图一下午做完，能直接用吗？
   tool: AI 起草、我来验证
-  duration: '4:02'
+  duration: '2:12'
   summary: 分割模型一下午抠完两千张图，直接上线却缺了耳机线：AI 起草，人来验证。
   chapter: 6
   section: '6.4'

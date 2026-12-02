@@ -250,7 +250,7 @@ mask = r.masks.data[0].cpu().numpy()                      # 得到掩膜
 | 速度（编者 CPU 实测） | 不到 1 秒一张 | MobileSAM 约 3 秒一次，“分割一切”约 3 分钟 |
 | 适合 | 辅助驾驶、计数等自动化任务 | 交互抠图、辅助标注、医学影像勾画 |
 
-??? microvideo "思维工具微课｜两千张图一下午做完，能直接用吗？　4 分 02 秒"
+??? microvideo "思维工具微课｜两千张图一下午做完，能直接用吗？　2 分 12 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/v5.jpg">
       <source src="../../assets/video/v5.mp4" type="video/mp4">
